@@ -1,0 +1,3 @@
+timestamp,text,true_label,pred_prob,pred_label,threshold
+2025-11-02T14:54:02.302990,WIN $$$ click this link!!!,1,0.6541909148390396,1,0.523207694976477
+2025-11-02T14:54:20.578133,WIN $$$ click this link!!!,1,0.6541909148390396,1,0.523207694976477
